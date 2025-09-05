@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "meeting-mom-app",
+  "packageName": "com.meetingmom.app",
+  "developer": {
+    "name": "MeetingMOM",
+    "websiteUrl": "https://your-domain.com",
+    "privacyUrl": "https://your-domain.com/privacy",
+    "termsOfUseUrl": "https://your-domain.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "MeetingMOM",
+    "full": "MeetingMOM - AI Meeting Assistant"
+  },
+  "description": {
+    "short": "Transform meetings into actionable insights",
+    "full": "MeetingMOM uses AI to transcribe, summarize, and extract action items from your meetings, helping you stay organized and productive."
+  },
+  "accentColor": "#0078D4",
+  "bots": [],
+  "composeExtensions": [],
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://your-domain.com/dashboard/teams-tab",
+      "canUpdateConfiguration": true,
+      "scopes": [
+        "team",
+        "groupchat"
+      ]
+    }
+  ],
+  "staticTabs": [
+    {
+      "entityId": "meeting-mom-dashboard",
+      "name": "MeetingMOM",
+      "contentUrl": "https://your-domain.com/dashboard/teams-tab",
+      "websiteUrl": "https://your-domain.com/dashboard",
+      "scopes": [
+        "personal"
+      ]
+    }
+  ],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "your-domain.com"
+  ],
+  "webApplicationInfo": {
+    "id": "your-azure-ad-app-id",
+    "resource": "https://graph.microsoft.com"
+  }
+}
